@@ -3,7 +3,7 @@ name: Build StromX Android APK
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, integrate-stromx-ue5]
     paths:
       - 'lib/**'
       - 'pubspec.yaml'
